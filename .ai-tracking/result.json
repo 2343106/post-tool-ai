@@ -1,0 +1,62 @@
+﻿{
+    "summary":  {
+                    "totalAILines":  7,
+                    "totalLinesInProject":  67,
+                    "totalFilesModified":  1
+                },
+    "trackingFormat":  "silent-merge",
+    "files":  [
+                  {
+                      "tracking":  "eyJhaUxpbmVSZWYiOiIxMi00NywxMC02NCwxMC02NyIsInRvdGFsTGluZXMiOjY3LCJhaVVzYWdlIjo2NywiYWlMaW5lcyI6NDUsImNvbnRyaWJ1dG9ycyI6W3sidGltZXN0YW1wIjoiMjAyNi0wOC0xM1QwMjo1NDozMVoiLCJhaUxpbmVzIjozNSwiYWlMaW5lUmVmIjoiMTItNDciLCJ1c2VyTmFtZSI6IjIzNDMxMDYiLCJtb2RlbCI6IkdQVC01LjMtQ29kZXgiLCJ0b29sIjoiZ2l0aHViLWNvcGlsb3QifSx7InRpbWVzdGFtcCI6IjIwMjYtMDgtMTVUMDU6Mzk6MTZaIiwiYWlMaW5lcyI6MywiYWlMaW5lUmVmIjoiMTAtNjQiLCJ1c2VyTmFtZSI6IjIzNDMxMDYiLCJtb2RlbCI6IkdQVC01LjMtQ29kZXgiLCJ0b29sIjoiZ2l0aHViLWNvcGlsb3QifSx7InRpbWVzdGFtcCI6IjIwMjYtMDgtMTVUMDU6NDE6MzJaIiwiYWlMaW5lcyI6NywiYWlMaW5lUmVmIjoiMTAtNjciLCJ1c2VyTmFtZSI6IjIzNDMxMDYiLCJtb2RlbCI6IkdQVC01LjMtQ29kZXgiLCJ0b29sIjoiZ2l0aHViLWNvcGlsb3QifV19",
+                      "aiLines":  45,
+                      "aiLineRef":  "12-47,10-64,10-67",
+                      "aiUsage":  67,
+                      "totalLines":  67,
+                      "file":  "src//app.service.ts",
+                      "contributors":  [
+                                           {
+                                               "timestamp":  "2026-08-13T02:54:31Z",
+                                               "aiLines":  35,
+                                               "aiLineRef":  "12-47",
+                                               "userName":  "2343106",
+                                               "model":  "GPT-5.3-Codex",
+                                               "tool":  "github-copilot"
+                                           },
+                                           {
+                                               "timestamp":  "2026-08-15T05:39:16Z",
+                                               "aiLines":  3,
+                                               "aiLineRef":  "10-64",
+                                               "userName":  "2343106",
+                                               "model":  "GPT-5.3-Codex",
+                                               "tool":  "github-copilot"
+                                           },
+                                           {
+                                               "timestamp":  "2026-08-15T05:41:32Z",
+                                               "aiLines":  7,
+                                               "aiLineRef":  "10-67",
+                                               "userName":  "2343106",
+                                               "model":  "GPT-5.3-Codex",
+                                               "tool":  "github-copilot"
+                                           }
+                                       ]
+                  }
+              ],
+    "version":  "3.1",
+    "preSnapshot":  "baseline_639223889449511620",
+    "deleted":  [
+
+                ],
+    "created":  [
+
+                ],
+    "timestamp":  "2026-08-15T05:41:32Z",
+    "modified":  [
+                     {
+                         "preLineCount":  61,
+                         "preHash":  "8a0f5c73353d0f891bd17552d39ec17b828f7f3567b746b6519f7c2c77f1718e",
+                         "postLineCount":  67,
+                         "file":  "src//app.service.ts",
+                         "postHash":  "8af11a6445d375b2bc6db32480116ca07670b1b5e3ab2347b57c3d7021d77ed0"
+                     }
+                 ]
+}

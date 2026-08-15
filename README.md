@@ -25,6 +25,20 @@
 
 [Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
 
+## AI Tracking
+
+Canonical guide for this repository:
+
+- [TRACKING_GUIDE.md](TRACKING_GUIDE.md)
+
+Quick commands:
+
+```powershell
+./scripts/verify-hooks.ps1
+./scripts/watch-ai-tracking.ps1
+./scripts/run-with-tracking.ps1
+```
+
 ## Project setup
 
 ```bash
